@@ -1,13 +1,13 @@
-plugins { id 'com.android.application' version '8.6.1' }
+plugins { id 'com.android.application' }
 
 android {
-    namespace 'com.nova.os'
+    namespace 'com.nova.iphone'
     compileSdk 35
     defaultConfig {
-        applicationId 'com.nova.os'
-        minSdk 23
+        applicationId 'com.nova.iphone'
+        minSdk 26
         targetSdk 28
         versionCode 1
-        versionName '1.0'
+        versionName '1.0.0'
     }
 }
